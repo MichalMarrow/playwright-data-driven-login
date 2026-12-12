@@ -1,0 +1,44 @@
+[
+  {
+    "id": "TC-1",
+    "project": "Web Application",
+    "column": "To Do",
+    "task": "Implement user authentication",
+    "tags": ["Feature", "High Priority"]
+  },
+  {
+    "id": "TC-2",
+    "project": "Web Application",
+    "column": "To Do",
+    "task": "Fix navigation bug",
+    "tags": ["Bug"]
+  },
+  {
+    "id": "TC-3",
+    "project": "Web Application",
+    "column": "In Progress",
+    "task": "Design system updates",
+    "tags": ["Design"]
+  },
+  {
+    "id": "TC-4",
+    "project": "Mobile Application",
+    "column": "To Do",
+    "task": "Push notification system",
+    "tags": ["Feature"]
+  },
+  {
+    "id": "TC-5",
+    "project": "Mobile Application",
+    "column": "In Progress",
+    "task": "Offline mode",
+    "tags": ["Feature", "High Priority"]
+  },
+  {
+    "id": "TC-6",
+    "project": "Mobile Application",
+    "column": "Done",
+    "task": "App icon design",
+    "tags": ["Design"]
+  }
+]
