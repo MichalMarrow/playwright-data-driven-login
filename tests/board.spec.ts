@@ -7,20 +7,7 @@ import boardScenarios from '../data/boardScenarios.json';
 import { defineConfig } from '@playwright/test';
 // Define an interface to represent the structure of each scenario in the boardScenarios.json file
 
-export default defineConfig({
-  testDir: './tests',
-  use: {
-    ignoreHTTPSErrors: true,
-    headless: false,
-  },
-});
-interface BoardScenario {
-  id: string;
-  project: string;
-  column: string;
-  task: string;
-  tags: string[];
-}
+
 // Define constants for the demo URL and login credentials
 const DEMO_URL = 'https://create-asana-like-pr-39y5.bolt.host/';
 const CREDENTIALS = {
