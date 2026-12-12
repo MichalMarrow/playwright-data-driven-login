@@ -15,6 +15,14 @@ const CREDENTIALS = {
   password: 'password123',
 };
 
+interface BoardScenario {
+  id: string;
+  project: string;
+  column: string;
+  task: string;
+  tags: string[];
+}
+
 test.describe('Asana Demo Board - Data-Driven Tests', () => {
   for (const scenario of boardScenarios as BoardScenario[]) {
     test(`${scenario.id}: ${scenario.project} - ${scenario.task}`, async ({ page }) => {
